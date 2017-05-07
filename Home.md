@@ -51,7 +51,7 @@ This script is used to extract the data based on your input, typically nodes con
 Some examples are like this:
 - a server or network hardware which get high load average and you want to see the reason of this incident
 - an application which get high load average and you want to see the reason of this incident
-- a storage which get high load avetage and you want to see 
+- a storage which get high load average and you want to see 
 
 Historically, some telemetry visualization tools such as ganglia are used to analyze root cause of such kind of incidents, but it is also useful to see the telemetry parameters for neighbor nodes.  
 applconn visualize which nodes are the neighbor of the target node, and make it easier to drill down the performance data for each incident.
