@@ -73,6 +73,7 @@ To enable this feature, enable_ganglia and ganglia_url in applconn.py have to be
 Since all the data is written in JSON, it is easily uploaded to ES and searched by Kibana.
 Typical CMDB usage like searching for Centos7 servers, will be done through kibana UI.
 
+![kibana-integration](https://github.com/tnaganawa/applconn/wiki/images/kibana-integration.png)
 
 
 # To add connectiviy information for third-party systems
