@@ -6,7 +6,7 @@ Welcome to the applconn wiki!
 - [Architecture](#architecture)
 - [Ganglia integration](#ganglia-integration)
 - [Kibana integration](#kibana-integration)
-- [To add connectiviy information for third party systems](#to-add-connectiviy-information-for-third-party-systems)
+- [To add connectivity information for third party systems](#to-add-connectivity-information-for-third-party-systems)
 
 # Usage
 
@@ -17,10 +17,10 @@ This is the top page of applconn and each element indicates following meaning:
 
 1. Search Option  
  used to indicate the condition to search the nodes
-2. Search Algorithsm  
+2. Search Algorithm  
  used to specify the algorithm to search for nodes
 3. dump raw data  
- used to see all the datas in applconn
+ used to see all the data in applconn
 
 For test data, set '1' for key, and press 'DFS search', then you will see a diagram like this.
 ![searchresult](https://github.com/tnaganawa/applconn/wiki/images/searchresult.png)
@@ -31,7 +31,7 @@ Now, you've got to the successful first graph search :)
 
 applconn meant to be several things, but most important usages are as follows:
 
-1. programatically readable, and editable CMDB
+1. programmatically readable, and editable CMDB
 1. visualize connectivity with the help of graph theory related things
 1. search CMDB contents from web browser
 
@@ -58,7 +58,7 @@ applconn visualize which nodes are the neighbor of the target node, and make it 
 
 ## searchtag feature
 
-To search the infromation effectively, you need to limit source of search (such as not overlay information but underlay)  
+To search the information effectively, you need to limit source of search (such as not overlay information but underlay)  
 To achieve this, applconn uses searchtag feature.  
 When you want to limit the nodes which you think they are relate to your incident, please set check boxes 'search tag'
 
@@ -83,15 +83,15 @@ Typical CMDB usage like searching for Centos7 servers, will be done through kiba
 ![kibana-integration](https://github.com/tnaganawa/applconn/wiki/images/kibana-integration.png)
 
 
-# To add connectiviy information for third-party systems
+# To add connectivity information for third-party systems
 
 When you want to deal with things that are not open source, in typical situation, you have to write down several scripts to see the detailed behaivor of that system, that include telemetry visualization and connectivity visualization scripts.
 
-With the help of applconn and ganglia, you only need to write down plugin to see the typical behaivor of your system.
+With the help of applconn and ganglia, you only need to write down plug-in to see the typical behaivor of your system.
 
 To add telemetry to ganglia, you would like to read gmetric usage:  
 https://github.com/ganglia/gmetric
 
-To add connectivity to applconn, you have to add a scirpt to batchregistery.py to analyze config files from that system.  
+To add connectivity to applconn, you have to add a script to batchregistery.py to analyze config files from that system.  
 This example for haproxy might be informative.  
 https://github.com/tnaganawa/applconn/commit/7fb8661e5fd8ecdd75be077ba8f3fdd4c6a1c477
