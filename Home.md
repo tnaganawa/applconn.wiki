@@ -1,21 +1,10 @@
 Welcome to the applconn wiki!
 
 
-# Usecase
-
-applconn meant to be several things, but most important usages are as follows:
-
-1. programatically readable, and editable CMDB
-1. visualize connectivity with the help of graph theory related things
-1. search CMDB contents from web browser
-
-To achieve all the three things with simplest data structure, applconn uses JSON as the data structure (not RDB), and use networkx and kibana to visualize the content of them.
-
-
 # Usage
 
 When you firstly open applconn, you'll see a web page like this:
-
+![toppage](https://github.com/tnaganawa/applconn/wiki/images/toppage.png)
 
 This is the top page of applconn and each element indicates following meaning:
 
@@ -27,8 +16,20 @@ This is the top page of applconn and each element indicates following meaning:
  used to see all the datas in applconn
 
 For test data, set '1' for key, and press 'DFS search', then you will see a diagram like this.
+![searchresult](https://github.com/tnaganawa/applconn/wiki/images/searchresult.png)
 
 Now, you've got to the successful first graph search :)
+
+# Typical Usecase
+
+applconn meant to be several things, but most important usages are as follows:
+
+1. programatically readable, and editable CMDB
+1. visualize connectivity with the help of graph theory related things
+1. search CMDB contents from web browser
+
+To achieve all the three things with simplest data structure, applconn uses JSON as the data structure (not RDB), and use networkx and kibana to visualize the content of them.
+
 
 # Architecture
 
@@ -47,6 +48,19 @@ Some examples are like this:
 
 Historically, some telemetry visualization tools such as ganglia are used to analyze root cause of such kind of incidents, but it is also useful to see the telemetry parameters for neighbor nodes.  
 applconn visualize which nodes are the neighbor of the target node, and make it easier to drill down the performance data for each incident.
+
+## searchtag feature
+
+To search the infromation effectively, you need to limit source of search (such as not overlay information but underlay)  
+To achieve this, applconn uses searchtag feature.  
+When you want to limit the nodes which you think they are relate to your incident, please set check boxes 'search tag'
+
+
+# Ganglia integration
+
+![mid-average](https://github.com/tnaganawa/applconn/wiki/images/mid-average.png)
+![high-average](https://github.com/tnaganawa/applconn/wiki/images/high-average.png)
+
 
 # To add connectiviy information for third-party systems
 
