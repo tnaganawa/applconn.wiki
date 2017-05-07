@@ -1,5 +1,12 @@
 Welcome to the applconn wiki!
 
+# Table of Contents  
+- [Usage](#Usage)  
+- [Typical Usecase](#typical-usecase)  
+- [Architecture](#architecture)
+- [Ganglia integration](#ganglia-integration)
+- [Kibana integration](#kibana-integration)
+- [To add connectiviy information for third party systems](#to-add-connectiviy-information-for-third-party-systems)
 
 # Usage
 
