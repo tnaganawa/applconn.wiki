@@ -25,7 +25,10 @@ This is the top page of applconn and each element indicates following meaning:
 For test data, set '1' for key, and press 'DFS search', then you will see a diagram like this.
 ![searchresult](https://github.com/tnaganawa/applconn/wiki/images/searchresult.png)
 
-Now, you've got to the successful first graph search :)
+Now, you've got to the successful first graph search :)  
+
+For more detailed usage, please check this youtube video.  
+https://youtu.be/ImkDwdXR_uw
 
 # Typical Usecase
 
